@@ -29,7 +29,7 @@ Un taller de desarrollo completo dentro de Android: agentes de IA que escriben y
 | **Git y GitHub** | Clonar, ramas, commits, pull requests y publicación en GitHub Pages integrados. |
 | **Privacidad** | Sin cuenta de Hefesto, sin anuncios, sin telemetría ni servidores propios. Tus archivos y claves se quedan en tu teléfono. |
 
-## Próximamente en Hefesto 1.1 *(prevista: 5 de enero de 2027)*
+## Novedades de Hefesto 1.1 *(2 de enero de 2027)*
 
 - **Nueva apariencia clara («Azul tinta»)** manteniendo el tema oscuro de forja.
 - **GitHub Copilot oficial en el chat** y acceso sin terminal desde la ficha del motor.

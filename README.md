@@ -29,7 +29,7 @@ A full development workshop inside Android — AI agents that write and fix code
 | **Git & GitHub** | Built-in clone, branches, commits, pull requests and GitHub Pages publishing. |
 | **Privacy First** | No Hefesto account, no ads, no telemetry, no project servers. Your files and keys stay on your device. |
 
-## Coming in Hefesto 1.1 *(planned: January 5, 2027)*
+## What's new in Hefesto 1.1 *(January 2, 2027)*
 
 - **New "Ink Blue" light appearance** alongside the classic dark forge theme.
 - **Official GitHub Copilot in chat** and terminal-free sign-in from the engine card.
