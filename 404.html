@@ -1,8 +1,64 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hefesto — Página no encontrada</title>
-<link rel="stylesheet" href="https://ortiz1022009.github.io/Hefesto/estilo.css"><meta name="robots" content="noindex"></head>
-<body><main class="cont" id="contenido" style="min-height:70vh;display:flex;flex-direction:column;justify-content:center">
-<p class="kicker">404</p><h1>Esa página no está.</h1>
-<p class="sub">Puede que el enlace sea antiguo o esté mal escrito. Lo importante está a un toque:</p>
-<div class="acciones" style="justify-content:flex-start"><a class="btn p g" href="https://ortiz1022009.github.io/Hefesto/es/">Inicio</a><a class="btn s g" href="https://ortiz1022009.github.io/Hefesto/es/instalar">Instalar</a><a class="btn s g" href="https://ortiz1022009.github.io/Hefesto/es/ayuda">Ayuda</a></div>
-</main></body></html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hefesto — Page not found</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#F6F8FC">
+<script>(function(){try{if(localStorage.getItem('hefesto-tema')==='oscuro'){document.documentElement.setAttribute('data-tema','oscuro');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#100F0D')}}catch(e){}})();</script>
+<style>
+:root{color-scheme:light;--fondo:#F6F8FC;--tinta:#172030;--tinta-2:#3E4C63;--tinta-3:#59677E;--linea-2:rgba(23,32,48,.18);--primario:#2F4C7C;--primario-hover:#233B62;--primario-tinta:#FFFFFF;--btn-s-bg:#FFFFFF;--sup-1:#EEF3F9}
+:root[data-tema="oscuro"]{color-scheme:dark;--fondo:#100F0D;--tinta:#F0EDE8;--tinta-2:#BDB7AE;--tinta-3:#969087;--linea-2:rgba(240,237,232,.18);--primario:#F3EEE3;--primario-hover:#FFFFFF;--primario-tinta:#100F0D;--btn-s-bg:rgba(255,255,255,.04);--sup-1:#181613}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+main{max-width:760px;min-height:100vh;margin:0 auto;padding:48px 24px;display:flex;flex-direction:column;justify-content:center}
+.marca-404{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-bottom:36px;text-decoration:none;color:var(--tinta);font-weight:700;font-size:16px;letter-spacing:.04em;text-transform:uppercase}
+.marca-404 img{width:28px;height:28px;border-radius:7px;display:block}
+.kicker{font-family:ui-monospace,monospace;font-size:12px;color:var(--tinta-3);letter-spacing:.08em;text-transform:uppercase;margin:0 0 18px}
+h1{margin:0;font-size:clamp(36px,8vw,64px);font-weight:500;letter-spacing:-.04em;line-height:1.05}
+.sub{color:var(--tinta-2);font-size:18px;max-width:56ch;margin:18px 0 0;line-height:1.55}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;text-decoration:none;transition:background .15s,border-color .15s}
+.btn.p{background:var(--primario);color:var(--primario-tinta)}
+.btn.p:hover{background:var(--primario-hover)}
+.btn.s{background:var(--btn-s-bg);color:var(--tinta);border-color:var(--linea-2)}
+.btn.s:hover{background:var(--sup-1)}
+.idioma{margin-top:28px;font-size:14px;color:var(--tinta-3)}
+.idioma a{color:var(--tinta-2);text-decoration:underline;text-underline-offset:4px}
+</style></head>
+<body><main id="contenido">
+<a class="marca-404" id="l-marca" href="en/index.html" aria-label="Hefesto"><img id="img-logo" src="logo-64.png" alt="" width="28" height="28">Hefesto</a>
+<p class="kicker">404</p>
+<h1 id="t404">That page isn't here.</h1>
+<p class="sub" id="s404">The link may be old or mistyped. The essentials are one tap away:</p>
+<div class="acciones">
+  <a class="btn p" id="l-inicio" href="en/index.html">Home</a>
+  <a class="btn s" id="l-instalar" href="en/instalar.html">Install</a>
+  <a class="btn s" id="l-ayuda" href="en/ayuda.html">Help</a>
+</div>
+<p class="idioma"><a id="l-alt" href="es/index.html" lang="es">Español</a></p>
+</main>
+<script>(function(){
+  var p=location.pathname;
+  var pathEs=/\/es(\/|$)/.test(p),pathEn=/\/en(\/|$)/.test(p);
+  var langs=((navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||'en']).map(function(x){return (x||'').slice(0,2).toLowerCase()});
+  var navLang='en';
+  for(var i=0;i<langs.length;i++){if(langs[i]==='es'||langs[i]==='en'){navLang=langs[i];break}}
+  var es=pathEs?true:(pathEn?false:navLang==='es');
+  var base=p.indexOf('/Hefesto/')===0?'/Hefesto/':(/\/(es|en)\//.test(p)?'../':'');
+  var lang=es?'es':'en',alt=es?'en':'es';
+  document.documentElement.lang=lang;
+  if(es){
+    document.title='Hefesto — Página no encontrada';
+    document.getElementById('t404').textContent='Esa página no está.';
+    document.getElementById('s404').textContent='Puede que el enlace sea antiguo o esté mal escrito. Lo importante está a un toque:';
+    document.getElementById('l-inicio').textContent='Inicio';
+    document.getElementById('l-instalar').textContent='Instalar';
+    document.getElementById('l-ayuda').textContent='Ayuda';
+    document.getElementById('l-alt').textContent='English';
+    document.getElementById('l-alt').setAttribute('lang','en');
+  }
+  document.getElementById('l-marca').setAttribute('href',base+lang+'/index.html');
+  document.getElementById('img-logo').setAttribute('src',base+'logo-64.png');
+  document.getElementById('l-inicio').setAttribute('href',base+lang+'/index.html');
+  document.getElementById('l-instalar').setAttribute('href',base+lang+'/instalar.html');
+  document.getElementById('l-ayuda').setAttribute('href',base+lang+'/ayuda.html');
+  document.getElementById('l-alt').setAttribute('href',base+alt+'/index.html');
+})();</script></body></html>

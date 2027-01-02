@@ -1,6 +1,6 @@
 # Privacidad
 
-Versión 2 · 18 de octubre de 2026 · Vale para Hefesto 1.0 y posteriores.
+Versión 2 · 2 de enero de 2027 · Vale para Hefesto 1.1 y posteriores.
 
 ## Lo esencial
 
@@ -26,7 +26,7 @@ Solo cuando tú lo pides, y siempre a quien tú elijas:
 - GitHub: clonar, subir cambios o abrir pull requests usa tu cuenta de GitHub. Para conectarla sin meter secretos en la app, el canje de la autorización pasa por un pequeño intermediario del proyecto (un Worker de Cloudflare) que guarda el estado de ese paso durante cinco minutos y luego lo borra; nunca ve tu código ni tus archivos.
 - Ágora y Biblioteca: descargar una herramienta o un material es una conexión con el servidor donde vive (GitHub, los repositorios de Ubuntu, Hugging Face, Sketchfab, Pexels, Pixabay, Freesound, Poly Haven…). Las fuentes con clave usan la clave que tú pusiste.
 - Comprobar versión nueva: una consulta a GitHub por la lista de versiones publicadas. No lleva nada tuyo aparte de lo que cualquier conexión lleva (tu dirección IP).
-- Reportar un problema: lo envías tú. Incluye lo que escribas, la versión de Hefesto y de Android, el modelo del teléfono, la memoria, el agente activo y las últimas líneas del registro. Las claves, tokens y contraseñas se tachan antes de salir, también si las pegaste sin querer. Ves el texto completo antes de enviarlo. Llega al correo del autor a través de un servicio de formularios; también puedes copiarlo o compartirlo por donde quieras en lugar de enviarlo.
+- Reportar un problema: lo envías tú. Incluye lo que escribas, la versión de Hefesto y de Android, el modelo del teléfono, la memoria, el agente activo y las últimas líneas del registro. Las claves, tokens y contraseñas se tachan antes de salir, también si las pegaste sin querer. Ves el texto completo antes de enviarlo. Llega al correo del autor a través de Supabase; también puedes copiarlo o compartirlo por donde quieras en lugar de enviarlo.
 - Apoyar el proyecto: el botón abre la página de Ko-fi en tu navegador. Lo que pase allí es entre Ko-fi y tú.
 
 ## Permisos
@@ -34,7 +34,7 @@ Solo cuando tú lo pides, y siempre a quien tú elijas:
 - Internet: para todo lo de arriba.
 - Micrófono: solo para dictar en el chat, con el reconocedor de voz de tu teléfono. Se pide la primera vez que tocas el micrófono y se puede negar: la app sigue funcionando.
 - Notificaciones: para avisarte cuando el agente termina, pide permiso o falla, y para seguir trabajando con la pantalla apagada.
-- Cámara: Hefesto no pide el permiso de cámara. «Tomar foto» abre la app de cámara del teléfono y recibe la foto.
+- Cámara: se usa para las funciones de captura que inicias, incluida la grabación de vídeo. Hefesto no debe acceder a ella sin iniciar esa función y conceder el permiso de Android. Los archivos capturados se guardan en el destino elegido por la app o por ti; no se envían automáticamente a un proveedor de IA.
 - Archivos: Hefesto usa el selector de Android. Solo toca los archivos que tú elijas abrir, importar o exportar.
 - Instalar aplicaciones: para que puedas instalar los APK que compiles. Siempre a través del instalador de Android.
 - Sin límites de batería (opcional): para que Android no corte una compilación o una respuesta larga.
@@ -59,7 +59,7 @@ Ajustes › Ayuda › Reportar un problema, o el repositorio público de Hefesto
 
 # Privacy
 
-Version 2 · 18 October 2026 · Applies to Hefesto 1.0 and later.
+Version 2 · January 2, 2027 · Applies to Hefesto 1.1 and later.
 
 ## The essentials
 
@@ -85,7 +85,7 @@ Only when you ask, and always to whom you choose:
 - GitHub: cloning, pushing changes or opening pull requests uses your GitHub account. To connect it without putting secrets in the app, the authorization exchange goes through a small project intermediary (a Cloudflare Worker) that keeps the state of that step for five minutes and then deletes it; it never sees your code or your files.
 - Agora and Library: downloading a tool or an asset is a connection to the server where it lives (GitHub, the Ubuntu repositories, Hugging Face, Sketchfab, Pexels, Pixabay, Freesound, Poly Haven…). Sources with a key use the key you entered.
 - Checking for a new version: one query to GitHub for the list of published releases. It carries nothing of yours beyond what any connection carries (your IP address).
-- Reporting a problem: you send it. It includes what you write, the Hefesto and Android versions, the phone model, memory, the active agent and the last lines of the log. Keys, tokens and passwords are redacted before it leaves, even if you pasted them by mistake. You see the full text before sending. It reaches the author's email through a form service; you can also copy or share it any way you like instead of sending it.
+- Reporting a problem: you send it. It includes what you write, the Hefesto and Android versions, the phone model, memory, the active agent and the last lines of the log. Keys, tokens and passwords are redacted before it leaves, even if you pasted them by mistake. You see the full text before sending. It reaches the author's email through Supabase; you can also copy or share it any way you like instead of sending it.
 - Supporting the project: the button opens the Ko-fi page in your browser. What happens there is between Ko-fi and you.
 
 ## Permissions
@@ -93,7 +93,7 @@ Only when you ask, and always to whom you choose:
 - Internet: for everything above.
 - Microphone: only to dictate in the chat, with your phone's speech recognizer. It is requested the first time you tap the microphone and can be refused: the app keeps working.
 - Notifications: to tell you when the agent finishes, asks for permission or fails, and to keep working with the screen off.
-- Camera: Hefesto does not request the camera permission. "Take photo" opens the phone's camera app and receives the picture.
+- Camera: used for the capture features you start, including video recording. Hefesto must not access it without starting that feature and granting the Android permission. Captured files are saved to the destination chosen by the app or by you; they are not sent automatically to an AI provider.
 - Files: Hefesto uses the Android picker. It only touches the files you choose to open, import or export.
 - Install apps: so you can install the APKs you build. Always through the Android installer.
 - No battery limits (optional): so Android does not cut off a build or a long answer.
