@@ -1,6 +1,6 @@
 # Licencia de uso
 
-Versión 2 · 18 de octubre de 2026 · Vale para Hefesto 1.0 y posteriores.
+Versión 2 · 2 de enero de 2027 · Vale para Hefesto 1.1 y posteriores.
 
 Hefesto es una aplicación de Diego Ortiz. Se reparte gratis, lista para instalar (APK). El código de la app no se publica; sí se publican, y se incluyen aquí, las licencias de todo el código abierto que lleva dentro.
 
@@ -13,7 +13,7 @@ Hefesto es una aplicación de Diego Ortiz. Se reparte gratis, lista para instala
 
 ## No puedes
 
-- Redistribuir el APK fuera de los canales oficiales (tiendas, repositorios o paquetes de terceros): así nadie instala una copia manipulada.
+- Redistribuir el APK fuera de los canales oficiales (GitHub Releases y Uptodown, https://hefesto.uptodown.com): así nadie instala una copia manipulada.
 - Modificar, descompilar o reempaquetar la app, ni publicar versiones derivadas o que se hagan pasar por Hefesto.
 - Vender la app ni presentarla como propia.
 - Usar el nombre «Hefesto» o su logotipo para otra app o servicio.
@@ -48,7 +48,7 @@ Ajustes › Ayuda › Reportar un problema, o el repositorio público de Hefesto
 
 # License of use
 
-Version 2 · 18 October 2026 · Applies to Hefesto 1.0 and later.
+Version 2 · January 2, 2027 · Applies to Hefesto 1.1 and later.
 
 Hefesto is an application by Diego Ortiz. It is distributed free of charge, ready to install (APK). The app's code is not published; the licenses of all the open source it carries are published and included here.
 
@@ -61,7 +61,7 @@ Hefesto is an application by Diego Ortiz. It is distributed free of charge, read
 
 ## You cannot
 
-- Redistribute the APK outside the official channels (third-party stores, repositories or packages): that way nobody installs a tampered copy.
+- Redistribute the APK outside the official channels (GitHub Releases and Uptodown, https://hefesto.uptodown.com): that way nobody installs a tampered copy.
 - Modify, decompile or repackage the app, or publish derived versions or ones posing as Hefesto.
 - Sell the app or present it as your own.
 - Use the name "Hefesto" or its logo for another app or service.

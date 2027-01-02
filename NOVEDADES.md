@@ -1,3 +1,60 @@
+## 1.1 — Rediseño, seguridad y Ágora ampliado *(2 de enero de 2027)*
+
+**Descargar:** [Hefesto-v1.1.apk](https://github.com/ortiz1022009/Hefesto/releases/download/v1.1/Hefesto-v1.1.apk) · 132,3 MB · Android 8.0+ · 64 bits  
+**SHA-256:** `a7c6a0411b6c9ac9faadfe97a919aaaa6e2455f840aca26b897308955aa5cc96`
+
+> [!WARNING]
+> **Aviso importante antes de actualizar a 1.1:** Por una reestructuración de seguridad y el cambio de versión de **Ubuntu**, algunos datos privados se eliminarán, determinadas sesiones activas (como las de **Antigravity**) se cerrarán y es posible que tengas que volver a instalar tus **agentes y herramientas de Ágora**. **Tus proyectos no se eliminarán**, aunque algunos pueden necesitar ajustes tras actualizar.
+
+### Nuevo
+
+- **Disponible también en Uptodown:** además de GitHub Releases, Hefesto cuenta con canal oficial opcional en [hefesto.uptodown.com](https://hefesto.uptodown.com).
+- **Sistema de reportes rediseñado:** reconstruido desde cero y conectado con **Supabase** para ofrecer mayor fiabilidad y mejor seguimiento.
+- **Versiones y actualizaciones en Ágora:** sistema de versiones para herramientas y actualizaciones integradas en las piezas compatibles.
+- **Nuevas opciones de accesibilidad** para mejorar la lectura y la navegación en toda la aplicación.
+- **Pestañas reordenables en proyectos:** mantén pulsada una pestaña (*Chat*, *Archivos*, *Vista*, etc.) y arrástrala para cambiar su orden, con **gestos horizontales** para una navegación más cómoda y accesible.
+- **Nueva apariencia clara («Azul tinta»):** interfaz más limpia, legible y equilibrada, manteniendo el tema oscuro de forja.
+- **GitHub Copilot oficial en el chat:** acceso por navegador, modelos anunciados por la cuenta, permisos nativos, cuota visible y una sesión independiente por chat con bóveda cifrada.
+- **Acceso sin terminal:** conecta Copilot o un proveedor compatible de OpenCode desde su ficha, con navegador y confirmación del programa oficial.
+- **Motores con su logotipo oficial:** OpenCode y Antigravity muestran su logo de marca en la lista de motores y en el chat.
+- **Vista dividida en proyectos:** combina editor con chat o vista previa, o dos archivos, conservando los borradores y ajustando el tamaño de los paneles.
+- **Revisión de secretos:** aviso local antes de compartir o subir, con ruta, línea y tipo, sin mostrar los valores y con cancelación explícita.
+- **Visores de SVG y diagramas Mermaid integrados**, sin cargas de red externas.
+- **Accesos directos Android:** fija un proyecto y su sección en el inicio, o vuelve a proyectos recientes manteniendo pulsado el icono de Hefesto.
+- **Favoritos de modelos:** marca modelos con la estrella y encuéntralos juntos agrupados por agente.
+- **Borrado reversible** para deshacer eliminaciones accidentales y formularios interactivos para preguntas de agentes ACP.
+- **API de respaldo opcional** ante errores compatibles y **botón de ideas (bombillo) en la pantalla principal** para enviar sugerencias directamente a GitHub Discussions.
+- **Reorganización de Ajustes** con el nuevo apartado **Preferencias**: conservar teclado al enviar, recordar pestaña, seguir respuestas, borradores por chat y abrir el último proyecto.
+- **Catálogo de Ágora ampliado** con nuevas piezas: KiCad, LibreOffice, Gitea, Octave, Neovim, bat, eza, zoxide, Git Delta, hyperfine, Micro, qpdf, MediaInfo, SQLite tools, Ninja, jadx, actionlint, Git LFS, ShellCheck, pre-commit, mypy, Pyright, git-filter-repo, esbuild, Biome, Vitest, Prettier, shfmt, goimports, gopls, golangci-lint y dotnet-ef (según entorno y arquitectura).
+- **Y otras nuevas funciones y utilidades** repartidas por toda la app.
+
+### Mejoras
+
+- **Rediseño y reestructuración desde cero:** renovados **Hefesto API**, el **chat**, la **vista previa**, el apartado de **descargas de Ágora**, la **terminal** y la experiencia de usuario dentro de los **proyectos**. Si prefieres la apariencia anterior, puedes volver a ella desde *Ajustes › Apariencia*.
+- **Entorno Linux actualizado y menos consumo de tokens:** actualización de la versión de **Ubuntu**, reestructuración interna de **Ágora**, mejoras generales de rendimiento y optimizaciones para reducir el consumo excesivo de tokens.
+- **Modo lite y arranque escalonado:** un interruptor apaga de una vez efectos, degradado, movimiento y el Gradle residente; al abrir un proyecto no se levanta OpenCode ni la voz hasta que los usas.
+- **Imágenes y PDF para modelos compatibles:** preparación visual más clara y aviso cuando un modelo no admite adjuntos visuales.
+- **Gestión de cuentas de Antigravity**, agrupación de variantes de razonamiento anunciadas y notas de actualización copiables en las fichas de agentes.
+- **Selector de idioma y gestos entre pestañas más estables**, además de cambio rápido de AAPT2 entre Ubuntu y Termux desde Ágora.
+- **Protección en la firma y exportación de APK**, mejoras en perfiles API, terminal, vista previa, actividad y proyectos web.
+- **Miniaturas 3D más estables**, mantenimiento y versiones visibles en Ágora, y descargas más rápidas (sin llamada extra a `curl` en el preludio).
+- **Y muchas otras mejoras generales** de rendimiento, pulido y experiencia de usuario.
+
+### Corregido
+
+- Múltiples correcciones de traducción en los **14 idiomas** y resolución de errores y cierres inesperados.
+- El tema ya no se deshace solo al cambiar la apariencia dentro de un proyecto, salir o cerrar la app.
+- Sin tope de pasos ni de tiempo en el agente: un turno sigue trabajando lo que haga falta y solo se detiene al pulsar el botón rojo.
+- OpenCode suelta los modelos desconectados o no disponibles en tu país y continúa con el predeterminado sin muros de registro, además de recuperar sesiones tras rechazos MCP.
+- Los nombres de agentes y modelos ya no se cortan a la mitad, y el modelo en uso aparece primero en la lista.
+- Respuestas interrumpidas: un único reintento sin transmisión en directo si no empezó ninguna herramienta; los fragmentos incompletos no se ejecutan.
+- Archivos en su sitio: si el agente escribe una ruta larga como `/projects/PROYECTO/carpeta/nota.md`, va a la carpeta correcta sin duplicar `projects/`.
+- El aviso de espera ya no regaña («Lleva 15 min…»): solo muestra qué hace el agente y cuánto tiempo lleva.
+- Selecciones antiguas: si un proyecto usaba un agente retirado, vuelve a Hefesto sin borrar sus chats.
+- Agentes y terminal: se distingue un CLI independiente en Linux de un motor integrado en el chat, y los registros de instalación ya no se duplican.
+- Mejor visibilidad y recuperación en agentes ACP, protección de `MEMORIA.md` y medición del espacio en Linux.
+- **Y múltiples correcciones adicionales** de estabilidad y comportamiento.
+
 ## 1.0.9 — PDF comprimido, idioma estable y Ágora traducida
 
 **Descargar:** [Hefesto-v1.0.9.apk](https://github.com/ortiz1022009/Hefesto/releases/download/v1.0.9/Hefesto-v1.0.9.apk) · 126,0 MB · Android 8.0+ · 64 bits
